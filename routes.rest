@@ -1,0 +1,32 @@
+### Get all contacts
+GET http://localhost:3000/contacts
+
+### Get single contact
+GET http://localhost:3000/contacts/6a488b00e26ba99becf0af76
+
+### Create contact
+POST http://localhost:3000/contacts
+Content-Type: application/json
+
+{
+  "firstName": "Samuel",
+  "lastName": "Vargas",
+  "email": "sv@email.com",
+  "favoriteColor": "Green",
+  "birthday": "2011-01-10"
+}
+
+### Update contact
+PUT http://localhost:3000/contacts/6a488b00e26ba99becf0af76
+Content-Type: application/json
+
+{
+  "firstName": "Priscilla",
+  "lastName": "Valverde",
+  "email": "priscilla@test.com",
+  "favoriteColor": "Blue",
+  "birthday": "1995-01-10"
+}
+
+### Delete contact
+DELETE http://localhost:3000/contacts/6a4c65f0ac8493022f6594f3
